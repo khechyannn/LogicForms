@@ -1,0 +1,138 @@
+.user-message {
+    background-color: #fff;
+    color: #333;
+    padding: 1px;
+    text-align: left;
+    font-size: 16px;
+    border-bottom: 2px solid #9e8b77;
+    font-style: italic;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 550px; 
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.user-message strong {
+    font-weight: bold;
+    color: #867461;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #e8e6e1;
+    margin: 0;
+}
+
+.background {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.container {
+    background: linear-gradient(135deg, #d4c0b1, #9e8b77);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    width: 550px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.input-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.input-group input {
+    width: 50px;
+    height: 35px;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.input-group button {
+    background: #b0976d;
+    height: 40px;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+}
+
+.input-group button:hover {
+    background: #9b835e;
+}
+
+#formulas-container {
+    margin-top: 20px;
+}
+
+.expression-box {
+    width: 75%;
+    height: 35px;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#calculate-btn {
+    background: #b0976d;
+    height: 45px;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 220px;
+}
+
+#calculate-btn:hover {
+    background: #9b835e;
+}
+
+.hidden {
+    display: none;
+}
+
+#output-result {
+    margin-top: 30px;
+    border: 2px solid #9e8b77;
+    padding: 15px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-size: 18px;
+    color: #333;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disjunctive Normal Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='dnf_styles.css') }}">
+    <script src="{{ url_for('static', filename='dnf.js') }}"></script>
+
+</head>
+<body>
+
+    <div class="dnf-container">
+        <div class="user-message">
+            <p style="text-align: left;">
+                <strong> New to the app? You can use:</strong><br>
+                1.<strong>A.</strong> to type the universal quantifier (∀) <br>
+                2.<strong>E.</strong> for the existential quantifier (∃) <strong> directly from the keyboard.</strong>
+            </p>
+        </div>
+        <h1>Mathematical Logic Step by Step</h1>
+        <p class="subtitle">Disjunctive Normal Form</p>
+        
+        <div class="input-box">
+            <input type="text" id="input-expression" class="expression-box" placeholder="Enter expression...">  
+        </div>
+
+        <div class="btn"> 
+            <button class="del-all-btn">Delete</button>
+            <button class="calculate-btn">Calculate!</button>
+            <button class="backspace-btn">⌫</button>
+        </div>
+
+        <div class="buttons-container">
+            <div class="row">
+                <button class="logic-btn">!</button>
+                <button class="logic-btn">&</button>
+                <button class="logic-btn">|</button>
+                <button class="logic-btn">→</button>
+                <button class="logic-btn">↔</button>
+                <button class="logic-btn">∃</button>
+            </div>
+            
+            <div class="row">
+                <button class="logic-btn">∀</button>
+                <button class="logic-btn">(</button>
+                <button class="logic-btn">)</button>
+                <button class="logic-btn">A</button>
+                <button class="logic-btn">B</button>
+                <button class="logic-btn">C</button>
+            </div>
+        </div>
+
+        <div class="output-box">
+            <div id="output-result" class="result-box"></div>
+        </div>
+    </div>
+
+
+  <script>
+    document.querySelector(".calculate-btn").addEventListener("click", function () {
+      const input = document.getElementById("input-expression").value;
+      const result = processExpression(input);
+      document.getElementById("output-result").innerText = result;
+    });
+  </script>
+</body>
+</html>

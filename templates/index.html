@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematical Logic</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Mathematical Logic</h1>
+        <div class="links">
+            <div class="column">
+                <a href="{{ url_for('dnf') }}">Disjunctive Normal Form</a>
+                <a href="{{ url_for('cnf') }}">Conjunctive Normal Form</a>
+                <a href="{{ url_for('pnf') }}">Prenex Normal Form</a>
+                <a href="{{ url_for('universum') }}">Herbrand Universe</a>
+            </div>
+            <div class="column">
+                <a href="{{ url_for('logical_consequence') }}">Logical Consequence</a>
+                <a href="{{ url_for('snf') }}">Skolem Normal Form</a>
+                <a href="{{ url_for('truth_table') }}">Truth Table</a>
+            </div>
+            <div class="column">
+                <a href="{{ url_for('propositional_resolution') }}">Propositional Resolution</a>
+                <a href="{{ url_for('unification_algorithm') }}">Syntactic Unification</a>
+                <a href="{{ url_for('fol') }}">Resolution method in FOL</a>
+                <a href="{{ url_for('equational_unification') }}">Equational Unification</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical Consequence</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='logical_consequence_styles.css') }}">
+    <script src="{{ url_for('static', filename='logical_consequence_script.js') }}" defer></script>
+</head>
+<body>
+    <div class="background">
+        <div class="container">
+            <div class="user-message">
+                <p>
+                    <strong> New to the app? You can use:</strong><br>
+                    1.<strong>-></strong> for the implication sign (→) <br>
+                    2.<strong>|</strong> for the disjunction sign (∨) <br>
+                    3.<strong>&</strong> for the conjunction sign (∧) <br>
+                    4.<strong>!</strong> for the negation sign (¬)
+                </p>
+            </div>
+            <h1>Logical Consequence</h1>
+            <div class="input-group">
+                <label for="formula-count">Enter number of formulas:</label>
+                <input type="number" id="formula-count" min="1">
+                <button id="generate-formulas">Go On</button>
+            </div>
+            <div id="formulas-container"></div>
+            <button id="calculate-btn" class="hidden">Calculate</button>
+            <div id="output-result"></div>
+        </div>
+    </div>
+</body>
+</html>
